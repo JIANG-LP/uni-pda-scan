@@ -1,0 +1,111 @@
+{
+	"id": "pda-scan",
+	"displayName": "pda-scan",
+	"version": "1.0.0",
+	"description": "PDA 广播扫码组件",
+	"keywords": [
+        "pda-scan",
+        "pda",
+        "scanner",
+        "scan",
+        "android"
+    ],
+	"repository": "",
+	"dcloudext": {
+		"type": "component-vue",
+		"sale": {
+			"regular": {
+				"price": "0.00"
+			},
+			"sourcecode": {
+				"price": "0.00"
+			}
+		},
+		"contact": {
+            "qq": "2622918191"
+		},
+		"npmurl": "",
+		"darkmode": "x",
+		"i18n": "x",
+		"widescreen": "√"
+	},
+	"uni_modules": {
+		"dependencies": [],
+		"encrypt": [],
+		"platforms": {
+			"cloud": {
+				"tcb": "x",
+				"aliyun": "x",
+				"alipay": "x"
+			},
+			"client": {
+				"uni-app": {
+					"vue": {
+						"vue2": {
+                            "extVersion": "1.0.0",
+                            "minVersion": ""
+                        },
+						"vue3": {
+                            "extVersion": "1.0.0",
+                            "minVersion": ""
+                        }
+					},
+					"web": {
+						"safari": "x",
+						"chrome": "x"
+					},
+					"app": {
+						"vue": {
+                            "extVersion": "1.0.0",
+                            "minVersion": ""
+                        },
+						"nvue": {
+                            "extVersion": "1.0.0",
+                            "minVersion": ""
+                        },
+						"android": {
+                            "extVersion": "1.0.0",
+                            "minVersion": "24"
+                        },
+						"ios": "x",
+						"harmony": "x"
+					},
+					"mp": {
+						"weixin": "x",
+						"alipay": "x",
+						"toutiao": "x",
+						"baidu": "x",
+						"kuaishou": "x",
+						"jd": "x",
+						"harmony": "x",
+						"qq": "x",
+						"lark": "x"
+					},
+					"quickapp": {
+						"huawei": "x",
+						"union": "x"
+					}
+				},
+				"uni-app-x": {
+					"web": {
+						"safari": "n",
+						"chrome": "n"
+					},
+					"app": {
+						"android": "-",
+						"ios": "-",
+						"harmony": "-"
+					},
+					"mp": {
+						"weixin": "n"
+					}
+				}
+			}
+		}
+    },
+    "engines": {
+        "HBuilderX": "^3.1.0",
+        "uni-app": "^3.7.0",
+        "uni-app-x": ""
+    }
+}
